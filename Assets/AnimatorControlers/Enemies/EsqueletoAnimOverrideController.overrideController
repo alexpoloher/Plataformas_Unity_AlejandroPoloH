@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: EsqueletoAnimOverrideController
+  m_Controller: {fileID: 9100000, guid: 5ee0d6eea3748914aacbe4fa88fbf87b, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 2684c0f3d3faaf1428aff871cc26bbff, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: e6363fb901867fe4a97bf312df86f02e, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 43f8f196da502a245a1a97eacf72b893, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 799e3829b1398434ba42fbab062acb25, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: bfdaf65ffb9f06644bdfc8bc602ce5f1, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: cf9f803ed7acdba488f6570efcf36481, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: f6adf81828c562e4aba3f61f05c26ed4, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: c13fe56736c0f5742bcc66a5374ead89, type: 2}

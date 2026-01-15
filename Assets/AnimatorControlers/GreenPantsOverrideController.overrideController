@@ -1,0 +1,15 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: GreenPantsOverrideController
+  m_Controller: {fileID: 9100000, guid: 5a77095f4218df24d8503257dc6afbfb, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 087207fdede6df84290495b1736b8985, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: c7d564a92654cbc4cb252d9a8745d954, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: d8fa3f379fa1fa74eb74d4f5c5f8f2dc, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 2dd95d6d2c57f974fa215feb4aa57679, type: 2}
